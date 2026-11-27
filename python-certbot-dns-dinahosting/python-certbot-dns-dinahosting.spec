@@ -11,6 +11,7 @@ Summary:        Dinahosting DNS Authenticator plugin for Certbot
 License:        Apache-2.0
 URL:            https://github.com/rdrgzlng/%{project}
 Source0:        %{url}/archive/%{commit}/%{project}-%{commit}.tar.gz
+Patch:          0001-fix-build.patch
 
 BuildArch:      noarch
 BuildRequires:  python3-devel
